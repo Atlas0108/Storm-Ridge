@@ -1,0 +1,40 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Flutter",
+            "request": "launch",
+            "type": "dart",
+            "program": "${workspaceFolder}/lib/main.dart",
+            "cwd": "${workspaceFolder}",
+            "args": [],
+            "toolArgs": [
+                "--devtools-server-address=localhost"
+            ]
+        },
+        {
+            "name": "Flutter (Chrome)",
+            "request": "launch",
+            "type": "dart",
+            "program": "${workspaceFolder}/lib/main.dart",
+            "cwd": "${workspaceFolder}",
+            "deviceId": "chrome",
+            "args": [],
+            "toolArgs": [
+                "--devtools-server-address=localhost"
+            ]
+        },
+        {
+            "name": "Flutter (macOS)",
+            "request": "launch",
+            "type": "dart",
+            "program": "${workspaceFolder}/lib/main.dart",
+            "cwd": "${workspaceFolder}",
+            "deviceId": "macos",
+            "args": [],
+            "toolArgs": [
+                "--devtools-server-address=localhost"
+            ]
+        }
+    ]
+}

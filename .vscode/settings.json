@@ -1,0 +1,13 @@
+{
+  "dart.flutterSdkPath": "/Users/seananderson/Development/flutter",
+  "dart.sdkPath": "/Users/seananderson/Development/flutter/bin/cache/dart-sdk",
+  "dart.flutterCreateAndroidLanguage": "kotlin",
+  "dart.flutterCreateIOSLanguage": "swift",
+  "dart.flutterCreatePlatforms": ["android", "ios", "web"],
+  "dart.openDevTools": "flutter",
+  "dart.previewFlutterUiGuides": true,
+  "dart.previewFlutterUiGuidesCustomTracking": true,
+  "dart.showInspectorNotificationsForWidgetErrors": true,
+  "dart.enableSdkFormatter": true,
+  "dart.flutterHotReloadOnSave": "allFiles"
+}
